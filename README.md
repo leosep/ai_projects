@@ -94,4 +94,8 @@ PhotoProcessor.exe "Source Folder" "Destination Folder" [width] [height] [dpi]
 PhotoProcessor.exe "C:\FotosTests\Originals" "C:\FotosTests\Converted" 400 400 72
 ```
 
+- Input formats: jpg, jpeg, png, bmp, tif, tiff, webp. Output is always JPEG (`.jpg`) with exactly the requested size and DPI.
+- The destination folder must be different from the source folder.
+- Exit codes: `0` all OK, `1` fatal error, `2` some files failed, `64` invalid arguments, `130` cancelled (Ctrl+C).
+
 
